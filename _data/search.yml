@@ -1,0 +1,230 @@
+- title: Report a problem
+  description: Prepare a factual correction, tool fault, broken-page report, or focused improvement request with the exact page address attached.
+  url: /report/
+  project: TheHoboKingdom
+  type: Site
+  keywords: report correction evidence bug broken link fault issue request github
+
+- title: Complete update archive
+  description: Every recorded public release, tool, guide, archive, and site change, filterable by project and type.
+  url: /updates/
+  project: TheHoboKingdom
+  type: Archive
+  keywords: update history changelog release revision archive date project feed
+
+- title: TheHoboKingdom tools
+  description: Planning, campaign, mod, reference, and backup tools that keep their working data in the current browser.
+  url: /tools/
+  project: TheHoboKingdom
+  type: Tool
+  keywords: tools local private export import json recovery planning records backup data manager
+
+- title: Local tool data manager
+  description: Review six recognised saved areas and export or restore them together as one versioned browser-only backup.
+  url: /tools/data/
+  project: TheHoboKingdom
+  type: Tool
+  keywords: local browser storage data backup restore import export json privacy version migration device
+
+- title: Mod manifest and freeze tool
+  description: Record the exact game, loader, mod files, dependencies, side, load order, test state, and last working copy.
+  url: /tools/mod-manifest/
+  project: TheHoboKingdom
+  type: Tool
+  keywords: mod manifest profile version dependency load order compatibility freeze rollback minecraft vintage story
+
+- title: Shared multiplayer session record
+  description: Keep the players, roles, connection details, decisions, problems, backup, and next jobs in one exportable sheet.
+  url: /tools/session-record/
+  project: TheHoboKingdom
+  type: Tool
+  keywords: multiplayer coop session players roles server connection progress backup handover
+
+- title: AURA
+  description: My Adaptive Utility for Real-world Advancement self-development RPG, its progression systems, and mockups of the planned screens. Paused.
+  url: /aura/
+  project: AURA
+  type: Project
+  keywords: app quests skills attributes classes gold titles mastery level 100 mockup design
+
+- title: Vintage Story
+  description: "Notes from our multiplayer world: roles, early progress, mod stack, server setup, and fixes."
+  url: /vintage-story/
+  project: Vintage Story
+  type: Project
+  keywords: smith farmer blackguard copper cellar pottery mods server
+
+- title: Minecraft
+  description: The Forge modpacks I build for our group, with installation notes, progression changes, and exact versions.
+  url: /minecraft/
+  project: Minecraft
+  type: Project
+  keywords: forge curseforge modpack recipes progression
+
+- title: Minecraft 2 project record
+  description: My current vanilla-friendly progression pack, its design rules, planned systems, and release checks.
+  url: /minecraft/minecraft-2/
+  project: Minecraft
+  type: Reference
+  keywords: backpack pouch bundle food farming fishing wildlife worldgen
+
+- title: Minecraft common fixes
+  description: Checks for keybind conflicts, inventory problems, missing dependencies, crashes, and joining failures.
+  url: /minecraft/common-fixes/
+  project: Minecraft
+  type: Guide
+  keywords: inventory hotbar keybind crash dependency server fix
+
+- title: S.T.A.L.K.E.R.
+  description: My Zone references, mod notes, troubleshooting, and short fiction. Paused; StalkerNet continues on its own page.
+  url: /stalker/
+  project: S.T.A.L.K.E.R.
+  type: Project
+  keywords: zone anomaly mutant faction modpack fiction
+
+- title: StalkerNet
+  description: The v4.3.6 working fallback, current features, recovery history, and next jobs for my PDA application.
+  url: /stalker/stalkernet/
+  project: StalkerNet
+  type: Project
+  keywords: app pda map comms archive jobs firebase
+
+- title: StalkerNet changelog
+  description: The tested recovery chain from v4.3.0 to the current v4.3.6 fallback.
+  url: /stalker/stalkernet/changelog/
+  project: StalkerNet
+  type: Changelog
+  keywords: version release recovery stable fallback
+
+- title: Stalkers' Ends
+  description: My short-fiction collection, with each story following a different stalker to their end in the Zone.
+  url: /stalker/stalkers-ends/
+  project: S.T.A.L.K.E.R.
+  type: Collection
+  keywords: anthology fiction death anomaly mutant memorial
+
+- title: Dungeons & Dragons
+  description: Our public campaign records, characters, handouts, homebrew, and table references.
+  url: /dnd/
+  project: Dungeons & Dragons
+  type: Project
+  keywords: campaign character one-shot homebrew handout
+
+- title: Stormwreck campaign chronicle
+  description: A player-safe record of the completed Stormwreck Isle arc and its surviving consequences.
+  url: /dnd/campaign-chronicles/stormwreck-isle/
+  project: Dungeons & Dragons
+  type: Chronicle
+  keywords: sharruth dragon orcus bahamut grong pubezaki
+
+- title: D&D player resources
+  description: Character journals, quick references, handouts, and finished material for our table.
+  url: /dnd/resources/
+  project: Dungeons & Dragons
+  type: Collection
+  keywords: printable character journal reference player handout
+
+- title: D&D tools
+  description: Original printable character sheets and browser-only tools for characters, campaign chronicles, encounters, and handouts.
+  url: /dnd/tools/
+  project: Dungeons & Dragons
+  type: Tool
+  keywords: dnd 5e tools character builder creator printable pdf sheet campaign session chronicle initiative handout local
+
+- title: D&D 5e character builder
+  description: Build and save a 5e-compatible character record, calculate basic modifiers, print it, or export it as JSON.
+  url: /dnd/tools/character-builder/
+  project: Dungeons & Dragons
+  type: Tool
+  keywords: character creator builder ability score modifier save skill proficiency armour class hit points spell attack save dc json
+
+- title: D&D campaign chronicle builder
+  description: Record a session and keep the player-safe public chronicle separate from GM-only preparation.
+  url: /dnd/tools/session-chronicle/
+  project: Dungeons & Dragons
+  type: Tool
+  keywords: campaign session log chronicle party gm notes private public decisions rewards consequences recap
+
+- title: D&D 5e-compatible character record PDF
+  description: Original three-page printable sheet for character details, skills, combat, equipment, features, and spellcasting.
+  url: /downloads/dnd-5e-character-record-sheet.pdf
+  project: Dungeons & Dragons
+  type: Download
+  keywords: printable pdf blank character sheet 5e spell sheet equipment features
+
+- title: D&D 5e-compatible quick character sheet PDF
+  description: Original one-page printable sheet for one-shots, companions, side characters, and simple builds.
+  url: /downloads/dnd-5e-quick-character-sheet.pdf
+  project: Dungeons & Dragons
+  type: Download
+  keywords: printable pdf blank quick character sheet 5e one shot companion npc
+
+- title: Tabletop projects
+  description: My expansions, quick-start material, printable references, and tabletop work outside the D&D archive.
+  url: /tabletop/
+  project: Tabletop
+  type: Project
+  keywords: board game ttrpg printables design
+
+- title: Tabletop tools
+  description: Browser-only tools for initiative, conditions, printable handouts, and shared campaign work.
+  url: /tabletop/tools/
+  project: Tabletop
+  type: Tool
+  keywords: tabletop ttrpg tool initiative conditions combat round handout printable local
+
+- title: Initiative and condition tracker
+  description: Track initiative, rounds, turns, health, defence, conditions, concentration, and encounter notes in the browser.
+  url: /tabletop/tools/initiative-tracker/
+  project: Tabletop
+  type: Tool
+  keywords: initiative tracker round turn order hp health defence armor armour condition concentration encounter combat
+
+- title: Tabletop handout maker
+  description: Turn a letter, notice, clue, field report, or item record into a printable in-world handout.
+  url: /tabletop/tools/handout-builder/
+  project: Tabletop
+  type: Tool
+  keywords: handout generator maker printable pdf letter notice clue field report item prop
+
+- title: Z-Land quick-start project
+  description: My playtest narration, infection overview, characters, handouts, and plans for the first sessions.
+  url: /tabletop/z-land/
+  project: Tabletop
+  type: Playtest
+  keywords: zombie infection narration quick start campaign
+
+- title: The Last of Us — Escape the Dark fan expansion
+  description: Character overhauls, crafting work, equipment, chapter cards, and versioned printable plans.
+  url: /tabletop/the-last-of-us-escape-the-dark/
+  project: Tabletop
+  type: Playtest
+  keywords: joel ellie bill cards board game booster fan expansion
+
+- title: The Armoury
+  description: My history and arms channel, with the research, sources, and transcripts behind each video.
+  url: /armoury/
+  project: The Armoury
+  type: Project
+  keywords: weapon armour history sten video channel youtube documentary transcript sources
+
+- title: A Week at a Time
+  description: My psychological horror short novel about Eli and his sister Mara after a rabies-like outbreak. The first draft is complete and in revision.
+  url: /a-week-at-a-time/
+  project: A Week at a Time
+  type: Project
+  keywords: writing book novel horror post-apocalyptic survival drama eli mara infected outbreak revision
+
+- title: The Hollow March
+  description: My browser RPG with exploration, dialogue, and tactical combat, at a very basic first draft.
+  url: /hollow-march/
+  project: The Hollow March
+  type: Project
+  keywords: game rpg browser tactical combat dialogue exploration draft
+
+- title: Baldur's Gate 3
+  description: A space I have kept for future mod collections, party builds, and co-op notes.
+  url: /bg3/
+  project: Baldur's Gate 3
+  type: Project
+  keywords: mods builds co-op planned

@@ -1,0 +1,68 @@
+---
+title: About
+description: Why I built TheHoboKingdom, what I publish here, and how I label unfinished or uncertain work.
+nav_section: about
+---
+
+<section class="page-hero">
+  <div class="shell about-hero">
+    <div class="about-hero-copy">
+      <p class="eyebrow">About the site</p>
+      <h1>Why I built TheHoboKingdom.</h1>
+      <p class="lead">It began as somewhere to keep my game notes. It grew into a home for the projects I could no longer sensibly leave scattered through folders and old conversations.</p>
+    </div>
+    <figure class="identity-card">
+      <span class="identity-mark-frame">
+        <img src="{{ site.brand_image | relative_url }}" alt="The brown THK identity mark used by TheHoboKingdom" width="1536" height="1536">
+      </span>
+      <figcaption>The THK mark used across the site and my other profiles.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section shell">
+  <div class="content-grid">
+    <div class="content">
+      <h2>What belongs here</h2>
+      <p>I publish things I expect to need again: guides, project records, modpack instructions, printable handouts, and the history behind ongoing builds.</p>
+
+      <h2>How material is organised</h2>
+      <p>Projects are grouped by game. Guides keep the same address and show when they were last updated. Downloads are kept away from drafts so there is no mistaking an experiment for a finished release.</p>
+
+      <h2 id="labels">What the labels mean</h2>
+      <div class="content-badges" aria-label="Content status labels">
+        <span class="content-badge content-badge--official">Official rule</span>
+        <span class="content-badge content-badge--tested">Tested result</span>
+        <span class="content-badge content-badge--strategy">Strategy</span>
+        <span class="content-badge content-badge--modded">Modded</span>
+        <span class="content-badge content-badge--research">Open research</span>
+        <span class="content-badge content-badge--playtest">Playtest</span>
+      </div>
+      <ul>
+        <li><strong>Official rule:</strong> taken from the named official manual or documentation.</li>
+        <li><strong>Tested result:</strong> reproduced or checked in the version shown on the page.</li>
+        <li><strong>Strategy:</strong> my interpretation or recommendation, not a rule from the manual.</li>
+        <li><strong>Modded:</strong> belongs to a named mod and may not apply to an unmodded game.</li>
+        <li><strong>Open research:</strong> there is evidence, but I do not consider the question settled.</li>
+        <li><strong>Playtest:</strong> usable now, but still expected to change.</li>
+      </ul>
+
+      <h2>Writing voice</h2>
+      <p>I use first person when I am explaining why I made something, and “we” for games shared with friends. Rules and reference pages stay neutral. If I am not certain about a claim, I say so.</p>
+
+      <h2>Built in the open</h2>
+      <p>The site runs on GitHub Pages. The public site source and new change history are available in the <a href="https://github.com/BaconNipz/TheHoboKingdom-Public">TheHoboKingdom repository</a>.</p>
+    </div>
+
+    <aside class="sidebar">
+      <h2>Start exploring</h2>
+      <nav>
+        <a href="{{ '/projects/' | relative_url }}">Project directory</a>
+        <a href="{{ '/guides/' | relative_url }}">Guide library</a>
+        <a href="{{ '/downloads/' | relative_url }}">Downloads</a>
+        <a href="{{ '/search/' | relative_url }}">Search</a>
+        <a href="#labels">Content labels</a>
+      </nav>
+    </aside>
+  </div>
+</section>

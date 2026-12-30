@@ -1,0 +1,92 @@
+---
+title: StalkerNet
+description: The current working fallback, features, and next development jobs for my StalkerNet PDA project.
+nav_section: projects
+project_id: stalkernet
+---
+
+<section class="page-hero">
+  <div class="shell hero-media-grid">
+   <div>
+    <div class="breadcrumbs">
+      <a href="{{ '/projects/' | relative_url }}">Projects</a>
+      <span aria-hidden="true">/</span>
+      <a href="{{ '/stalker/' | relative_url }}">S.T.A.L.K.E.R.</a>
+      <span aria-hidden="true">/</span>
+      <span>StalkerNet</span>
+    </div>
+    <p class="eyebrow">Application project</p>
+    <h1>StalkerNet</h1>
+    <p class="lead">StalkerNet is my mobile-friendly S.T.A.L.K.E.R. Anomaly PDA for messages, jobs, maps, field records, and a shared in-universe archive.</p>
+    <div class="meta-row">
+      <span class="status status--stable">Stable baseline</span>
+      <span class="meta-chip">v4.3.6</span>
+      <span class="meta-chip">Firebase</span>
+      <span class="meta-chip">Mobile-first</span>
+      <span class="meta-chip">Updated 23 November 2026</span>
+    </div>
+   </div>
+    <figure class="phone-frame">
+      <video data-motion-video autoplay muted loop playsinline preload="metadata" width="600" height="1144" poster="{{ '/assets/images/projects/stalkernet-poster.webp' | relative_url }}" aria-label="StalkerNet on my phone: the relay boot screen, sign-in, my Stalker card, and a message posted to public chat.">
+        <source src="{{ '/assets/video/stalkernet-tour.mp4' | relative_url }}" type="video/mp4">
+      </video>
+      <figcaption>Recorded on my phone, November 2026. A full walkthrough will follow.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section shell">
+  <div class="content-grid">
+    <article class="content">
+      <div class="notice">
+        <p><strong>Recovery point:</strong> <code>StalkerNet_Cloud_Sync_Status_v4_3_6.zip</code> is the latest build I have confirmed as working. I will keep it untouched until a newer build passes the same checks.</p>
+      </div>
+
+      <h2 id="purpose">Project purpose</h2>
+      <p>I want StalkerNet to feel like a Zone PDA while still being a useful mobile application. It combines player messages with jobs, identification, maps, field references, settings, and cloud-backed records.</p>
+
+      <h2 id="features">Working feature areas</h2>
+      <ul>
+        <li><strong>Comms:</strong> chat, search and filters, lightweight drafts, moderation tools, blocking, deletion, and online or last-seen state.</li>
+        <li><strong>Map:</strong> world and sub-zone maps, default locations, custom markers, filters, descriptions, and cloud-saved markers.</li>
+        <li><strong>Archive:</strong> factions, mutants, anomalies, medicine, public dossiers, and searchable reference material.</li>
+        <li><strong>Jobs:</strong> job listings with filter and sort behaviour.</li>
+        <li><strong>ID:</strong> personal profile, faction patch, rank, battery, and signal presentation.</li>
+        <li><strong>Settings:</strong> display preferences, audio cues, install and cache tools, backup and restore, error reporting, and cloud-sync status.</li>
+      </ul>
+
+      <h2 id="history">Confirmed recovery chain</h2>
+      <p>I keep the fallback history because it makes regressions much easier to trace. The most recent recorded milestones are:</p>
+      <ul>
+        <li><strong>v4.3.6:</strong> Cloud Sync Status.</li>
+        <li><strong>v4.3.5:</strong> Public Dossier Tools.</li>
+        <li><strong>v4.3.4:</strong> Archive Search and Filter.</li>
+        <li><strong>v4.3.3:</strong> Map Marker Click Fix.</li>
+        <li><strong>v4.3.1:</strong> Jobs Filter and Sort.</li>
+        <li><strong>v4.3.0:</strong> Comms Search and Filter.</li>
+      </ul>
+      <p><a href="{{ '/stalker/stalkernet/changelog/' | relative_url }}">Open the complete public changelog →</a></p>
+
+      <h2 id="next">Next priorities</h2>
+      <ol>
+        <li>Fill the missing steps between the accepted fallback versions.</li>
+        <li>Keep tested releases separate from experimental builds.</li>
+        <li>Write the installation and recovery steps in plain language.</li>
+        <li>Record a full walkthrough of the current interface.</li>
+        <li>Link a public download when the package is ready to share.</li>
+      </ol>
+    </article>
+
+    <aside class="sidebar">
+      <h2>On this page</h2>
+      <nav>
+        <a href="#purpose">Project purpose</a>
+        <a href="#features">Working features</a>
+        <a href="#history">Recovery chain</a>
+        <a href="{{ '/stalker/stalkernet/changelog/' | relative_url }}">Complete changelog</a>
+        <a href="#next">Next priorities</a>
+        <a href="{{ '/stalker/' | relative_url }}">S.T.A.L.K.E.R. hub</a>
+      </nav>
+    </aside>
+  </div>
+</section>

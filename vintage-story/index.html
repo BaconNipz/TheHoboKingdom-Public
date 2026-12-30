@@ -1,0 +1,73 @@
+---
+title: Vintage Story
+description: Notes from our three-player Vintage Story world, including roles, progress, mods, server setup, and fixes.
+nav_section: projects
+project_id: vintage-story
+---
+
+{% assign project_record = site.data.projects | where: 'id', page.project_id | first %}
+
+<section class="page-hero">
+  <div class="shell">
+    <div class="breadcrumbs"><a href="{{ '/projects/' | relative_url }}">Projects</a><span aria-hidden="true">/</span><span>Vintage Story</span></div>
+    <p class="eyebrow">Three-player survival record</p>
+    <h1>Vintage Story</h1>
+    <p class="lead">This is the record for our three-player world: who handles what, how far we reached, which mods we used, and what needs fixing before we try again.</p>
+    <div class="meta-row">
+      {% include project-meta.html project=project_record %}
+      <span class="meta-chip">Recorded on 1.22.3</span>
+      <span class="meta-chip">Modded</span>
+    </div>
+  </div>
+</section>
+{% include project-status.html project=project_record %}
+
+<section class="section shell">
+  <div class="content-grid">
+    <article class="content">
+      <h2 id="roles">The role split</h2>
+      <div class="summary-grid">
+        <section class="summary-card"><h3>Smith</h3><p>Handles copper, tools, moulds, metalworking, and the jobs that move the whole group into better equipment.</p></section>
+        <section class="summary-card"><h3>Farmer</h3><p>Builds the food supply, expands the crops, manages storage, and keeps us from living on whatever happens to be nearby.</p></section>
+        <section class="summary-card"><h3>Blackguard</h3><p>Handles dangerous exploration, defence, hunting, and the fighting that gives the other two roles time to develop the settlement.</p></section>
+      </div>
+
+      <h2 id="checkpoint">Latest recorded checkpoint</h2>
+      <p>The first trial reached the pottery age in roughly an hour and a half. A cellar and storage area were established, with four crocks, four cooking pots, four bowls, fired pick and hammer moulds, and two crucibles recorded. Three storage vessels remained an early target.</p>
+      <p>Food was expected to last about eight days. Copper was the immediate bottleneck, with the group around halfway to the forty nuggets needed for the first proper tool cycle and panning continuing at night.</p>
+
+      <h2 id="mods">Mod record</h2>
+      <p>We still need to freeze the complete manifest before calling this a working pack. The record already includes Wild Farming Revival, Primitive Survival, A Culinary Artillery, Ancient Tools, VSImGui, Overhaul Lib, JSON Patches Lib, and the shader stack.</p>
+      <div class="notice"><p><strong>Dependency note:</strong> VSImGui 1.2.7 was identified as a required dependency during the earlier setup. Ancient Tools and A Culinary Artillery also appeared in crash reports and need exact version checks before the next public manifest.</p></div>
+
+      <h2>Working records</h2>
+      <div class="link-list">
+        <a class="link-card" href="{{ '/tools/mod-manifest/' | relative_url }}"><span><strong>Freeze the next mod profile</strong><small>Record the game version, exact files, dependencies, load order, tests, known problems, and rollback copy.</small></span><span aria-hidden="true">→</span></a>
+        <a class="link-card" href="{{ '/tools/session-record/' | relative_url }}"><span><strong>Record the next multiplayer session</strong><small>Keep our roles beside the current jobs, problems, decisions, backup, and next checkpoint.</small></span><span aria-hidden="true">→</span></a>
+      </div>
+
+      <h2 id="next">Before the next world</h2>
+      <ol>
+        <li>Freeze the exact game version, mod versions, dependencies, and load order.</li>
+        <li>Write one joining guide covering installation, the server address method, and the first successful connection.</li>
+        <li>Record confirmed crash fixes separately from guesses and abandoned attempts.</li>
+        <li>Keep a shared progression checklist for food security, copper, tools, storage, and the next technological jump.</li>
+        <li>Package the tested mod set only after every player can join the same world.</li>
+      </ol>
+    </article>
+
+    <aside class="sidebar">
+      <h2>Vintage Story sections</h2>
+      <nav>
+        <a href="#roles">Role split</a>
+        <a href="#checkpoint">Latest checkpoint</a>
+        <a href="#mods">Mod record</a>
+        <a href="{{ '/tools/mod-manifest/' | relative_url }}">Mod manifest tool</a>
+        <a href="{{ '/tools/session-record/' | relative_url }}">Session record tool</a>
+        <a href="#next">Before the next world</a>
+        <a href="{{ '/downloads/' | relative_url }}">Future pack download</a>
+        <a href="{{ '/projects/' | relative_url }}">All projects</a>
+      </nav>
+    </aside>
+  </div>
+</section>

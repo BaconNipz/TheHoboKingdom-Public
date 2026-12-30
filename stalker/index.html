@@ -1,0 +1,73 @@
+---
+title: S.T.A.L.K.E.R.
+description: My StalkerNet project, working recovery builds, Zone references, S.T.A.L.K.E.R. modding notes, and short fiction.
+nav_section: projects
+project_id: stalker
+---
+
+{% assign project_record = site.data.projects | where: 'id', page.project_id | first %}
+
+<section class="page-hero">
+  <div class="shell">
+    <div class="breadcrumbs">
+      <a href="{{ '/projects/' | relative_url }}">Projects</a>
+      <span aria-hidden="true">/</span>
+      <span>S.T.A.L.K.E.R.</span>
+    </div>
+    <p class="eyebrow">Projects from the Zone</p>
+    <h1>S.T.A.L.K.E.R.</h1>
+    <p class="lead">This is where I keep StalkerNet, its recovery builds, my Zone reference work, modding notes, fixes, and fiction.</p>
+    <div class="meta-row">
+      {% include project-meta.html project=project_record %}
+      <span class="meta-chip">Application</span>
+      <span class="meta-chip">Modding</span>
+    </div>
+  </div>
+</section>
+{% include project-status.html project=project_record %}
+
+<section class="section shell">
+  <div class="content-grid">
+    <div class="content">
+      <h2>Start here</h2>
+      <div class="link-list">
+        <a class="link-card" href="{{ '/stalker/stalkernet/' | relative_url }}">
+          <span>
+            <strong>StalkerNet project record</strong>
+            <small>What the application is, the current working fallback, its features, and what I plan to tackle next.</small>
+          </span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="link-card" href="{{ '/stalker/stalkernet/changelog/' | relative_url }}">
+          <span><strong>StalkerNet changelog</strong><small>The tested recovery chain from v4.3.0 to the current v4.3.6 fallback.</small></span><span aria-hidden="true">→</span>
+        </a>
+        <a class="link-card" href="{{ '/stalker/stalkers-ends/' | relative_url }}">
+          <span><strong>Stalkers' Ends</strong><small>My planned collection of short stories, each following a different stalker to their end.</small></span><span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <h2>What belongs in this hub</h2>
+      <ul>
+        <li>Confirmed StalkerNet milestones and recovery versions.</li>
+        <li>Installation, configuration, and troubleshooting material.</li>
+        <li>Zone, faction, mutant, anomaly, and medicine references.</li>
+        <li>Modpack records with exact versions and load order.</li>
+        <li>Short fiction and character memorials from the Zone.</li>
+      </ul>
+
+      <h2>Next additions</h2>
+      <p>The StalkerNet recovery chain now has its own changelog. Next I want to fill the gaps between the recorded builds, turn the tested fallbacks into proper release notes, and add modpack and troubleshooting pages once the versions and installation steps are checked.</p>
+    </div>
+
+    <aside class="sidebar">
+      <h2>S.T.A.L.K.E.R. sections</h2>
+      <nav>
+        <a href="{{ '/stalker/stalkernet/' | relative_url }}">StalkerNet</a>
+        <a href="{{ '/stalker/stalkernet/changelog/' | relative_url }}">StalkerNet changelog</a>
+        <a href="{{ '/stalker/stalkers-ends/' | relative_url }}">Stalkers' Ends</a>
+        <a href="{{ '/downloads/' | relative_url }}">Downloads</a>
+        <a href="{{ '/projects/' | relative_url }}">All projects</a>
+      </nav>
+    </aside>
+  </div>
+</section>

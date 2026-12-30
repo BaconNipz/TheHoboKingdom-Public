@@ -1,0 +1,60 @@
+---
+title: Search
+description: Search TheHoboKingdom public projects, guides, tools, and downloads.
+nav_section: search
+extra_js: /assets/site-search.js
+---
+
+<section class="page-hero page-hero--search">
+  <div class="shell">
+    <p class="eyebrow">Search the site</p>
+    <h1>Find the page without digging through the menus.</h1>
+    <p class="lead">Search public projects, guides, tools, and downloads.</p>
+  </div>
+</section>
+
+<section class="section shell" data-site-search>
+  <div class="search-controls">
+    <label class="search-query">
+      <span>Search words</span>
+      <input type="search" data-site-search-query placeholder="Try Minecraft, AURA, or StalkerNet…" autocomplete="off">
+    </label>
+    <label>
+      <span>Project</span>
+      <select data-site-search-project>
+        <option value="all">All projects</option>
+        {% assign projects = site.data.search | map: 'project' | uniq | sort %}
+        {% for project in projects %}<option value="{{ project | escape }}">{{ project }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>
+      <span>Type</span>
+      <select data-site-search-type>
+        <option value="all">All types</option>
+        {% assign types = site.data.search | map: 'type' | uniq | sort %}
+        {% for type in types %}<option value="{{ type | escape }}">{{ type }}</option>{% endfor %}
+      </select>
+    </label>
+  </div>
+
+  <p class="search-shortcut">Press <kbd>/</kbd> or <kbd>Ctrl</kbd> + <kbd>K</kbd> to open search from anywhere on the site.</p>
+
+
+  <p class="search-count" data-site-search-count aria-live="polite">Showing every main-site entry.</p>
+
+  <div class="search-section-heading">
+    <h2>Main site</h2>
+    <p>Projects, guides, tools, collections, and releases.</p>
+  </div>
+  <div class="search-result-list" data-site-results>
+    {% for entry in site.data.search %}
+    <article class="search-result" data-site-entry data-project="{{ entry.project | escape }}" data-type="{{ entry.type | escape }}" data-search="{{ entry.title | append: ' ' | append: entry.description | append: ' ' | append: entry.keywords | downcase | escape }}">
+      <div class="search-result-meta"><span>{{ entry.project }}</span><span>{{ entry.type }}</span></div>
+      <h3><a href="{{ entry.url | relative_url }}">{{ entry.title }}</a></h3>
+      <p>{{ entry.description }}</p>
+    </article>
+    {% endfor %}
+  </div>
+
+  <noscript><div class="notice"><p>Site search needs JavaScript. The <a href="{{ '/guides/' | relative_url }}">guide index</a>, <a href="{{ '/projects/' | relative_url }}">project directory</a> remain available without it.</p></div></noscript>
+</section>
